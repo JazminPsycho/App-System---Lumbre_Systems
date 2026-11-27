@@ -1,0 +1,24 @@
+{
+  "disabled": [],
+  "profiles": {
+    "estudio": [],
+    "desarrollo": [],
+    "profesional": [],
+    "concentracion": [],
+    "multimedia": [],
+    "descanso": []
+  },
+  "subjects": {
+    "Álgebra": []
+  },
+  "agenda": [],
+  "repositories": {},
+  "maintenance": {"disk_used_percent": 85},
+  "file_roots": {},
+  "archive_roots": {},
+  "backups": {},
+  "references": {},
+  "music_roots": {},
+  "bastion": {"authorized": false},
+  "transfer": {"authorized": false}
+}
